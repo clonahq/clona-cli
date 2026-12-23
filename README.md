@@ -1,7 +1,7 @@
 # Clona CLI
 
 Command-line interface for [Clona](https://clonahq.com): isolated Linux sandboxes, multi-service
-`clona.toml` stacks, Git worktrees, live snapshots, instant forks, SSH and VNC access, and MCP tools.
+`clona.toml` stacks, Git worktrees, live snapshots, forks, SSH and VNC access, and MCP tools.
 
 - Website: https://clonahq.com
 - CLI reference: https://clonahq.com/docs/cli-reference
@@ -45,18 +45,6 @@ clona fork sbx_01... --count 4
 The [Clona agent skill](https://github.com/clonahq/skill) teaches coding agents (Claude Code, Codex,
 Cursor, Gemini CLI, and others) to use `clona`; install it from that repository. `clona mcp` exposes
 the MCP server for the same agents.
-
-## GitHub Action
-
-[clonahq/clona-github-action](https://github.com/clonahq/clona-github-action) installs `clona` on a
-runner and runs a CI job inside a Clona sandbox restored from a warm snapshot:
-
-```yaml
-- uses: clonahq/clona-github-action@v1
-  with:
-    api-key: ${{ secrets.CLONA_API_KEY }}
-    run: pytest -q
-```
 
 ## License
 
