@@ -34,7 +34,7 @@ release lists the SHA-256 of every archive in `checksums.txt`.
 export CLONA_API_KEY="your_api_key"
 
 clona doctor
-clona create ubuntu24 --size s --name dev
+clona create ubuntu --size s --name dev
 clona exec sbx_01... "uname -a"
 clona snapshot sbx_01... --label warm
 clona fork sbx_01... --count 4
